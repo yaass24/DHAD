@@ -9,7 +9,7 @@ import { adsEnabled } from '../config/ads';
 
 /**
  * عن ضاد: صفحة تعريفية بالمشروع — الفكرة، والتجربتان، والجانب التقني،
- * وإعداد المحتوى والخصوصية، والتعريف بالمطوّرة وحقوق الملكية.
+ * وإعداد المحتوى والخصوصية، وحقوق الملكية.
  */
 export function About() {
   const scenes = STORIES.reduce((n, s) => n + s.scenes.length, 0);
@@ -136,23 +136,11 @@ export function About() {
         </div>
       </section>
 
-      <section className="section section-cream" aria-labelledby="author-title">
+      <section className="section section-cream" aria-labelledby="rights-title">
         <div className="container about-narrow">
-          <Reveal className="author-card">
-            <div className="author-mark">
-              <LogoMark size={64} />
-            </div>
-            <div>
-              <p className="eyebrow">خلف ضاد</p>
-              <h2 id="author-title">ياسمين المؤمن</h2>
-              <p className="author-role">طالبة نظم المعلومات الحاسوبية</p>
-              <p>تصميم وتطوير منصّة ضاد.</p>
-              <p>نشأت فكرة ضاد من الاهتمام بتوظيف نظم المعلومات والتقنية في تطوير حلول رقمية ذات أثر، تجمع بين تجربة المستخدم والمحتوى التعليمي، وتسهم في تعزيز حضور اللغة العربية في الحياة اليومية والمهنية.</p>
-            </div>
-          </Reveal>
           <Reveal className="rights-note">
-            <h3>حقوق الملكية الفكرية</h3>
-            <p className="rights-line">© 2026 ضاد — ياسمين المؤمن</p>
+            <h3 id="rights-title">حقوق الملكية الفكرية</h3>
+            <p className="rights-line">© 2026 ضاد</p>
             <p className="rights-line">جميع الحقوق محفوظة.</p>
             <p>ضاد مشروع تقني تعليمي مستقل وغير تجاري، أُنشئ كمبادرة مجتمعية تهدف إلى تعزيز حضور اللغة العربية وتوظيف التقنية في خدمة تعلّمها واستخدامها.</p>
             <p>تخضع الخطوط والموارد الخارجية لتراخيص أصحابها، ولا يعني استخدامها وجود أي شراكة أو ارتباط رسمي بالجهات المالكة لها.</p>
