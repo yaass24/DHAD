@@ -132,6 +132,10 @@ export function LessonPlayer({ lesson }: { lesson: RhetoricLesson }) {
           <Icon name="check" size={18} /> {score.right}/{lesson.questions.length}
         </span>
         <SoundToggle compact />
+        <Link to="/" className="player-exit" aria-label="الخروج إلى الصفحة الرئيسية (يُحفظ تقدّمك)">
+          <Icon name="home" size={18} />
+          <span>خروج</span>
+        </Link>
       </header>
 
       <main className="lesson-layout" id="main">

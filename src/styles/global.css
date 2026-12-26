@@ -1409,6 +1409,39 @@ button {
   top: 0;
   z-index: 20;
 }
+.player-exit {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 2px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  text-decoration: none;
+}
+.player-exit:hover {
+  background: var(--sand);
+  border-color: var(--green);
+  color: var(--green);
+}
+@media (max-width: 600px) {
+  .player-exit span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .player-exit {
+    padding: 8px 10px;
+  }
+}
 .player-title {
   display: grid;
   line-height: 1.3;

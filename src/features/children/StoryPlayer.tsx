@@ -137,6 +137,10 @@ export function StoryPlayer({ story }: { story: Story }) {
         </div>
         <ScoreCounter value={progress.runPoints} />
         <SoundToggle compact />
+        <Link to="/" className="player-exit" aria-label="الخروج إلى الصفحة الرئيسية (يُحفظ تقدّمك)">
+          <Icon name="home" size={18} />
+          <span>خروج</span>
+        </Link>
       </header>
 
       <main className="player-stage" id="main">

@@ -187,6 +187,10 @@ export function ConversationPlayer({ scenario }: { scenario: Scenario }) {
           <Icon name="target" size={18} /> {score.points}/{score.max}
         </span>
         <SoundToggle compact />
+        <Link to="/" className="player-exit" aria-label="الخروج إلى الصفحة الرئيسية (يُحفظ تقدّمك)">
+          <Icon name="home" size={18} />
+          <span>خروج</span>
+        </Link>
       </header>
 
       <main className="vn-layout" id="main">
